@@ -1,0 +1,265 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{368D0DE3-D6FA-4AC9-AA19-D1D877B976BE}|MovieTicketSellingApp\\MovieTicketSellingApp.csproj|c:\\users\\thanh tri\\source\\repos\\movieticketsellingapp\\movieticketsellingapp\\updatestatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{368D0DE3-D6FA-4AC9-AA19-D1D877B976BE}|MovieTicketSellingApp\\MovieTicketSellingApp.csproj|solutionrelative:movieticketsellingapp\\updatestatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{368D0DE3-D6FA-4AC9-AA19-D1D877B976BE}|MovieTicketSellingApp\\MovieTicketSellingApp.csproj|C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\movieticketsellingapp\\loginui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{368D0DE3-D6FA-4AC9-AA19-D1D877B976BE}|MovieTicketSellingApp\\MovieTicketSellingApp.csproj|solutionrelative:movieticketsellingapp\\loginui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{368D0DE3-D6FA-4AC9-AA19-D1D877B976BE}|MovieTicketSellingApp\\MovieTicketSellingApp.csproj|C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\movieticketsellingapp\\updatestatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{368D0DE3-D6FA-4AC9-AA19-D1D877B976BE}|MovieTicketSellingApp\\MovieTicketSellingApp.csproj|solutionrelative:movieticketsellingapp\\updatestatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{368D0DE3-D6FA-4AC9-AA19-D1D877B976BE}|MovieTicketSellingApp\\MovieTicketSellingApp.csproj|C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\movieticketsellingapp\\seats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{368D0DE3-D6FA-4AC9-AA19-D1D877B976BE}|MovieTicketSellingApp\\MovieTicketSellingApp.csproj|solutionrelative:movieticketsellingapp\\seats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{368D0DE3-D6FA-4AC9-AA19-D1D877B976BE}|MovieTicketSellingApp\\MovieTicketSellingApp.csproj|C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\movieticketsellingapp\\moviesmod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{368D0DE3-D6FA-4AC9-AA19-D1D877B976BE}|MovieTicketSellingApp\\MovieTicketSellingApp.csproj|solutionrelative:movieticketsellingapp\\moviesmod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{368D0DE3-D6FA-4AC9-AA19-D1D877B976BE}|MovieTicketSellingApp\\MovieTicketSellingApp.csproj|C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\movieticketsellingapp\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{368D0DE3-D6FA-4AC9-AA19-D1D877B976BE}|MovieTicketSellingApp\\MovieTicketSellingApp.csproj|solutionrelative:movieticketsellingapp\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{368D0DE3-D6FA-4AC9-AA19-D1D877B976BE}|MovieTicketSellingApp\\MovieTicketSellingApp.csproj|C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\movieticketsellingapp\\master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{368D0DE3-D6FA-4AC9-AA19-D1D877B976BE}|MovieTicketSellingApp\\MovieTicketSellingApp.csproj|solutionrelative:movieticketsellingapp\\master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{368D0DE3-D6FA-4AC9-AA19-D1D877B976BE}|MovieTicketSellingApp\\MovieTicketSellingApp.csproj|C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\movieticketsellingapp\\master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{368D0DE3-D6FA-4AC9-AA19-D1D877B976BE}|MovieTicketSellingApp\\MovieTicketSellingApp.csproj|solutionrelative:movieticketsellingapp\\master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{368D0DE3-D6FA-4AC9-AA19-D1D877B976BE}|MovieTicketSellingApp\\MovieTicketSellingApp.csproj|C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\movieticketsellingapp\\signupui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{368D0DE3-D6FA-4AC9-AA19-D1D877B976BE}|MovieTicketSellingApp\\MovieTicketSellingApp.csproj|solutionrelative:movieticketsellingapp\\signupui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{368D0DE3-D6FA-4AC9-AA19-D1D877B976BE}|MovieTicketSellingApp\\MovieTicketSellingApp.csproj|C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\movieticketsellingapp\\signupui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{368D0DE3-D6FA-4AC9-AA19-D1D877B976BE}|MovieTicketSellingApp\\MovieTicketSellingApp.csproj|solutionrelative:movieticketsellingapp\\signupui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{368D0DE3-D6FA-4AC9-AA19-D1D877B976BE}|MovieTicketSellingApp\\MovieTicketSellingApp.csproj|C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\MovieTicketSellingApp\\LoginUI.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{368D0DE3-D6FA-4AC9-AA19-D1D877B976BE}|MovieTicketSellingApp\\MovieTicketSellingApp.csproj|solutionrelative:MovieTicketSellingApp\\LoginUI.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{368D0DE3-D6FA-4AC9-AA19-D1D877B976BE}|MovieTicketSellingApp\\MovieTicketSellingApp.csproj|C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\movieticketsellingapp\\viewdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{368D0DE3-D6FA-4AC9-AA19-D1D877B976BE}|MovieTicketSellingApp\\MovieTicketSellingApp.csproj|solutionrelative:movieticketsellingapp\\viewdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{368D0DE3-D6FA-4AC9-AA19-D1D877B976BE}|MovieTicketSellingApp\\MovieTicketSellingApp.csproj|C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\movieticketsellingapp\\viewdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{368D0DE3-D6FA-4AC9-AA19-D1D877B976BE}|MovieTicketSellingApp\\MovieTicketSellingApp.csproj|solutionrelative:movieticketsellingapp\\viewdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{368D0DE3-D6FA-4AC9-AA19-D1D877B976BE}|MovieTicketSellingApp\\MovieTicketSellingApp.csproj|C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\movieticketsellingapp\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{368D0DE3-D6FA-4AC9-AA19-D1D877B976BE}|MovieTicketSellingApp\\MovieTicketSellingApp.csproj|solutionrelative:movieticketsellingapp\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{368D0DE3-D6FA-4AC9-AA19-D1D877B976BE}|MovieTicketSellingApp\\MovieTicketSellingApp.csproj|C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\movieticketsellingapp\\master.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{368D0DE3-D6FA-4AC9-AA19-D1D877B976BE}|MovieTicketSellingApp\\MovieTicketSellingApp.csproj|solutionrelative:movieticketsellingapp\\master.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UpdateStatus.cs",
+              "DocumentMoniker": "C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\MovieTicketSellingApp\\UpdateStatus.cs",
+              "RelativeDocumentMoniker": "MovieTicketSellingApp\\UpdateStatus.cs",
+              "ToolTip": "C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\MovieTicketSellingApp\\UpdateStatus.cs",
+              "RelativeToolTip": "MovieTicketSellingApp\\UpdateStatus.cs",
+              "ViewState": "AgIAAJQAAAAAAAAAAADwv0wAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T03:03:27.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Master.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\MovieTicketSellingApp\\Master.Designer.cs",
+              "RelativeDocumentMoniker": "MovieTicketSellingApp\\Master.Designer.cs",
+              "ToolTip": "C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\MovieTicketSellingApp\\Master.Designer.cs",
+              "RelativeToolTip": "MovieTicketSellingApp\\Master.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T03:03:11.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Menu.cs",
+              "DocumentMoniker": "C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\MovieTicketSellingApp\\Menu.cs",
+              "RelativeDocumentMoniker": "MovieTicketSellingApp\\Menu.cs",
+              "ToolTip": "C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\MovieTicketSellingApp\\Menu.cs",
+              "RelativeToolTip": "MovieTicketSellingApp\\Menu.cs",
+              "ViewState": "AgIAAMMAAAAAAAAAAAAQwMEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T02:58:26.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SignUpUI.cs",
+              "DocumentMoniker": "C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\MovieTicketSellingApp\\SignUpUI.cs",
+              "RelativeDocumentMoniker": "MovieTicketSellingApp\\SignUpUI.cs",
+              "ToolTip": "C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\MovieTicketSellingApp\\SignUpUI.cs",
+              "RelativeToolTip": "MovieTicketSellingApp\\SignUpUI.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAkwBsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T13:06:44.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SignUpUI.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\MovieTicketSellingApp\\SignUpUI.cs",
+              "RelativeDocumentMoniker": "MovieTicketSellingApp\\SignUpUI.cs",
+              "ToolTip": "C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\MovieTicketSellingApp\\SignUpUI.cs [Design]",
+              "RelativeToolTip": "MovieTicketSellingApp\\SignUpUI.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T13:06:01.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ViewDetails.cs",
+              "DocumentMoniker": "C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\MovieTicketSellingApp\\ViewDetails.cs",
+              "RelativeDocumentMoniker": "MovieTicketSellingApp\\ViewDetails.cs",
+              "ToolTip": "C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\MovieTicketSellingApp\\ViewDetails.cs",
+              "RelativeToolTip": "MovieTicketSellingApp\\ViewDetails.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAuwCYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T13:06:26.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ViewDetails.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\MovieTicketSellingApp\\ViewDetails.cs",
+              "RelativeDocumentMoniker": "MovieTicketSellingApp\\ViewDetails.cs",
+              "ToolTip": "C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\MovieTicketSellingApp\\ViewDetails.cs [Design]",
+              "RelativeToolTip": "MovieTicketSellingApp\\ViewDetails.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T13:06:15.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UpdateStatus.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\MovieTicketSellingApp\\UpdateStatus.cs",
+              "RelativeDocumentMoniker": "MovieTicketSellingApp\\UpdateStatus.cs",
+              "ToolTip": "C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\MovieTicketSellingApp\\UpdateStatus.cs [Design]",
+              "RelativeToolTip": "MovieTicketSellingApp\\UpdateStatus.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T13:06:08.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Seats.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\MovieTicketSellingApp\\Seats.cs",
+              "RelativeDocumentMoniker": "MovieTicketSellingApp\\Seats.cs",
+              "ToolTip": "C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\MovieTicketSellingApp\\Seats.cs [Design]",
+              "RelativeToolTip": "MovieTicketSellingApp\\Seats.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T13:05:52.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MoviesMod.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\MovieTicketSellingApp\\MoviesMod.cs",
+              "RelativeDocumentMoniker": "MovieTicketSellingApp\\MoviesMod.cs",
+              "ToolTip": "C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\MovieTicketSellingApp\\MoviesMod.cs [Design]",
+              "RelativeToolTip": "MovieTicketSellingApp\\MoviesMod.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T13:01:07.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Menu.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\MovieTicketSellingApp\\Menu.cs",
+              "RelativeDocumentMoniker": "MovieTicketSellingApp\\Menu.cs",
+              "ToolTip": "C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\MovieTicketSellingApp\\Menu.cs [Design]",
+              "RelativeToolTip": "MovieTicketSellingApp\\Menu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T13:00:51.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Master.cs",
+              "DocumentMoniker": "C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\MovieTicketSellingApp\\Master.cs",
+              "RelativeDocumentMoniker": "MovieTicketSellingApp\\Master.cs",
+              "ToolTip": "C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\MovieTicketSellingApp\\Master.cs",
+              "RelativeToolTip": "MovieTicketSellingApp\\Master.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAuwCMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T08:26:47.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Master.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\MovieTicketSellingApp\\Master.cs",
+              "RelativeDocumentMoniker": "MovieTicketSellingApp\\Master.cs",
+              "ToolTip": "C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\MovieTicketSellingApp\\Master.cs [Design]",
+              "RelativeToolTip": "MovieTicketSellingApp\\Master.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-04T08:10:33.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoginUI.cs",
+              "DocumentMoniker": "C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\MovieTicketSellingApp\\LoginUI.cs",
+              "RelativeDocumentMoniker": "MovieTicketSellingApp\\LoginUI.cs",
+              "ToolTip": "C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\MovieTicketSellingApp\\LoginUI.cs",
+              "RelativeToolTip": "MovieTicketSellingApp\\LoginUI.cs",
+              "ViewState": "AgIAAIoAAACAXjgxT8A8wGwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-04T08:10:07.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginUI.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\MovieTicketSellingApp\\LoginUI.cs",
+              "RelativeDocumentMoniker": "MovieTicketSellingApp\\LoginUI.cs",
+              "ToolTip": "C:\\Users\\THANH TRI\\source\\repos\\MovieTicketSellingApp\\MovieTicketSellingApp\\LoginUI.cs [Design]",
+              "RelativeToolTip": "MovieTicketSellingApp\\LoginUI.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-04T08:09:55.03Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
